@@ -16,6 +16,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 </div>
+<img width="1393" height="845" alt="Ekran Resmi 2026-01-25 22 01 28" src="https://github.com/user-attachments/assets/245551ca-c59b-4edf-80de-8f547c65e880" />
 
 ---
 
